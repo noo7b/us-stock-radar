@@ -1,0 +1,36 @@
+name: Daily US Stock Sync
+
+on:
+  schedule:
+    - cron: '30 21 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run cloud_sync.py
+        run: python cloud_sync.py
+
+      - name: Commit and push updated data.js
+        run: |
+          if [ -n "$(git status --porcelain data.js)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data.js
+            git commit -m "Auto sync US stock data"
+            git push
+          else
+            echo "No changes in data.js"
+          fi
