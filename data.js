@@ -1,22 +1,18 @@
 window.RADAR_DATA = {
-  "updatedAtUTC": "2027-01-01 01:59 UTC",
-  "updatedAtPT": "2026-12-31 17:59 PT",
+  "updatedAtUTC": "2027-01-02 02:07 UTC",
+  "updatedAtPT": "2027-01-01 18:07 PT",
   "quoteSuccess": "29/29",
   "market": [
     {
       "symbol": "SPY",
       "name": "标普500",
       "price": 723.41,
-      "change1dPct": -1.75,
-      "change1wPct": -0.73,
-      "dollarVolume": 36483953553.0,
-      "volRatio": 0.99,
-      "lastDate": "12/30",
+      "change1dPct": -0.85,
+      "change1wPct": -1.5,
+      "dollarVolume": 47351814324.0,
+      "volRatio": 1.28,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 696.15
-        },
         {
           "d": "12/17",
           "c": 719.14
@@ -52,6 +48,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 729.61
+        },
+        {
+          "d": "12/31",
+          "c": 723.41
         }
       ]
     },
@@ -59,16 +59,12 @@ window.RADAR_DATA = {
       "symbol": "QQQ",
       "name": "纳指100",
       "price": 662.52,
-      "change1dPct": -1.81,
-      "change1wPct": -1.0,
-      "dollarVolume": 19911177324.0,
-      "volRatio": 0.71,
-      "lastDate": "12/30",
+      "change1dPct": -1.06,
+      "change1wPct": -2.18,
+      "dollarVolume": 22690051212.0,
+      "volRatio": 0.82,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 638.94
-        },
         {
           "d": "12/17",
           "c": 667.39
@@ -104,6 +100,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 669.63
+        },
+        {
+          "d": "12/31",
+          "c": 662.52
         }
       ]
     },
@@ -111,16 +111,12 @@ window.RADAR_DATA = {
       "symbol": "IWM",
       "name": "罗素2000",
       "price": 259.94,
-      "change1dPct": -2.49,
-      "change1wPct": -2.12,
-      "dollarVolume": 4948139858.0,
-      "volRatio": 0.85,
-      "lastDate": "12/30",
+      "change1dPct": -0.96,
+      "change1wPct": -2.56,
+      "dollarVolume": 7376291386.0,
+      "volRatio": 1.27,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 258.54
-        },
         {
           "d": "12/17",
           "c": 264.92
@@ -156,6 +152,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 262.45
+        },
+        {
+          "d": "12/31",
+          "c": 259.94
         }
       ]
     },
@@ -163,16 +163,12 @@ window.RADAR_DATA = {
       "symbol": "DIA",
       "name": "道琼斯",
       "price": 494.26,
-      "change1dPct": -1.89,
-      "change1wPct": -0.58,
-      "dollarVolume": 1064092354.0,
-      "volRatio": 0.84,
-      "lastDate": "12/30",
+      "change1dPct": -0.91,
+      "change1wPct": -1.18,
+      "dollarVolume": 1056579602.0,
+      "volRatio": 0.83,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 479.43
-        },
         {
           "d": "12/17",
           "c": 490.23
@@ -208,6 +204,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 498.8
+        },
+        {
+          "d": "12/31",
+          "c": 494.26
         }
       ]
     },
@@ -215,16 +215,12 @@ window.RADAR_DATA = {
       "symbol": "TLT",
       "name": "20年美债",
       "price": 77.79,
-      "change1dPct": -2.09,
-      "change1wPct": -2.62,
-      "dollarVolume": 1962377214.0,
-      "volRatio": 0.77,
-      "lastDate": "12/30",
+      "change1dPct": -1.74,
+      "change1wPct": -2.63,
+      "dollarVolume": 4312988760.0,
+      "volRatio": 1.78,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 81.64
-        },
         {
           "d": "12/17",
           "c": 80.58
@@ -260,6 +256,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 79.17
+        },
+        {
+          "d": "12/31",
+          "c": 77.79
         }
       ]
     },
@@ -267,16 +267,12 @@ window.RADAR_DATA = {
       "symbol": "GLD",
       "name": "黄金ETF",
       "price": 326.88,
-      "change1dPct": 0.81,
-      "change1wPct": -0.85,
-      "dollarVolume": 2057088528.0,
-      "volRatio": 0.76,
-      "lastDate": "12/30",
+      "change1dPct": 1.44,
+      "change1wPct": -1.34,
+      "dollarVolume": 2093829840.0,
+      "volRatio": 0.79,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 335.09
-        },
         {
           "d": "12/17",
           "c": 339.19
@@ -312,6 +308,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 322.23
+        },
+        {
+          "d": "12/31",
+          "c": 326.88
         }
       ]
     },
@@ -425,16 +425,12 @@ window.RADAR_DATA = {
       "symbol": "SMH",
       "name": "半导体",
       "price": 431.04,
-      "change1dPct": -2.93,
-      "change1wPct": -2.89,
-      "dollarVolume": 2865467712.0,
-      "volRatio": 0.75,
-      "lastDate": "12/30",
+      "change1dPct": -1.4,
+      "change1wPct": -4.57,
+      "dollarVolume": 2927365056.0,
+      "volRatio": 0.78,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 432.29
-        },
         {
           "d": "12/17",
           "c": 468.28
@@ -470,6 +466,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 437.14
+        },
+        {
+          "d": "12/31",
+          "c": 431.04
         }
       ]
     },
@@ -477,16 +477,12 @@ window.RADAR_DATA = {
       "symbol": "IGV",
       "name": "AI软件",
       "price": 104.72,
-      "change1dPct": 0.06,
-      "change1wPct": 1.19,
-      "dollarVolume": 539444136.0,
-      "volRatio": 0.68,
-      "lastDate": "12/30",
+      "change1dPct": -0.82,
+      "change1wPct": 1.1,
+      "dollarVolume": 485995048.0,
+      "volRatio": 0.63,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 97.9
-        },
         {
           "d": "12/17",
           "c": 101.2
@@ -522,6 +518,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 105.59
+        },
+        {
+          "d": "12/31",
+          "c": 104.72
         }
       ]
     },
@@ -529,16 +529,12 @@ window.RADAR_DATA = {
       "symbol": "XLK",
       "name": "科技",
       "price": 162.99,
-      "change1dPct": -1.99,
-      "change1wPct": -1.06,
-      "dollarVolume": 1610373798.0,
-      "volRatio": 0.86,
-      "lastDate": "12/30",
+      "change1dPct": -1.37,
+      "change1wPct": -2.29,
+      "dollarVolume": 1310129919.0,
+      "volRatio": 0.71,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 156.54
-        },
         {
           "d": "12/17",
           "c": 165.48
@@ -574,6 +570,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 165.25
+        },
+        {
+          "d": "12/31",
+          "c": 162.99
         }
       ]
     },
@@ -581,16 +581,12 @@ window.RADAR_DATA = {
       "symbol": "XLC",
       "name": "通讯服务",
       "price": 113.92,
-      "change1dPct": -1.81,
-      "change1wPct": -1.99,
-      "dollarVolume": 725738752.0,
-      "volRatio": 1.02,
-      "lastDate": "12/30",
+      "change1dPct": -0.51,
+      "change1wPct": -2.32,
+      "dollarVolume": 539616256.0,
+      "volRatio": 0.77,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 108.8
-        },
         {
           "d": "12/17",
           "c": 111.12
@@ -626,6 +622,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 114.5
+        },
+        {
+          "d": "12/31",
+          "c": 113.92
         }
       ]
     },
@@ -633,16 +633,12 @@ window.RADAR_DATA = {
       "symbol": "XLY",
       "name": "可选消费",
       "price": 116.83,
-      "change1dPct": -1.34,
-      "change1wPct": -1.06,
-      "dollarVolume": 485183307.0,
-      "volRatio": 0.6,
-      "lastDate": "12/30",
+      "change1dPct": -0.72,
+      "change1wPct": -1.32,
+      "dollarVolume": 573354908.0,
+      "volRatio": 0.77,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 113.33
-        },
         {
           "d": "12/17",
           "c": 115.36
@@ -678,6 +674,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 117.68
+        },
+        {
+          "d": "12/31",
+          "c": 116.83
         }
       ]
     },
@@ -685,16 +685,12 @@ window.RADAR_DATA = {
       "symbol": "XLF",
       "name": "金融",
       "price": 54.9,
-      "change1dPct": -1.91,
-      "change1wPct": -0.63,
-      "dollarVolume": 1032948990.0,
-      "volRatio": 0.51,
-      "lastDate": "12/30",
+      "change1dPct": -0.96,
+      "change1wPct": -1.12,
+      "dollarVolume": 1430018730.0,
+      "volRatio": 0.72,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 53.17
-        },
         {
           "d": "12/17",
           "c": 54.25
@@ -730,6 +726,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 55.43
+        },
+        {
+          "d": "12/31",
+          "c": 54.9
         }
       ]
     },
@@ -737,16 +737,12 @@ window.RADAR_DATA = {
       "symbol": "XLV",
       "name": "医疗创新",
       "price": 179.66,
-      "change1dPct": -1.13,
-      "change1wPct": 0.63,
-      "dollarVolume": 1287210002.0,
-      "volRatio": 0.7,
-      "lastDate": "12/30",
+      "change1dPct": -0.58,
+      "change1wPct": -0.06,
+      "dollarVolume": 1340083940.0,
+      "volRatio": 0.75,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 176.34
-        },
         {
           "d": "12/17",
           "c": 177.8
@@ -782,6 +778,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 180.7
+        },
+        {
+          "d": "12/31",
+          "c": 179.66
         }
       ]
     },
@@ -789,16 +789,12 @@ window.RADAR_DATA = {
       "symbol": "XLE",
       "name": "能源",
       "price": 62.74,
-      "change1dPct": -0.59,
-      "change1wPct": 2.1,
-      "dollarVolume": 1058750048.0,
-      "volRatio": 0.57,
-      "lastDate": "12/30",
+      "change1dPct": 0.11,
+      "change1wPct": 1.95,
+      "dollarVolume": 1393474222.0,
+      "volRatio": 0.76,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 57.19
-        },
         {
           "d": "12/17",
           "c": 58.69
@@ -834,6 +830,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 62.67
+        },
+        {
+          "d": "12/31",
+          "c": 62.74
         }
       ]
     },
@@ -841,16 +841,12 @@ window.RADAR_DATA = {
       "symbol": "XLI",
       "name": "工业",
       "price": 165.39,
-      "change1dPct": -2.21,
-      "change1wPct": -0.63,
-      "dollarVolume": 756593094.0,
-      "volRatio": 0.58,
-      "lastDate": "12/30",
+      "change1dPct": -1.49,
+      "change1wPct": -1.89,
+      "dollarVolume": 1082676018.0,
+      "volRatio": 0.86,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 160.12
-        },
         {
           "d": "12/17",
           "c": 163.64
@@ -886,6 +882,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 167.89
+        },
+        {
+          "d": "12/31",
+          "c": 165.39
         }
       ]
     },
@@ -893,16 +893,12 @@ window.RADAR_DATA = {
       "symbol": "XLP",
       "name": "必需消费",
       "price": 87.88,
-      "change1dPct": -1.52,
-      "change1wPct": -0.09,
-      "dollarVolume": 715123500.0,
-      "volRatio": 0.57,
-      "lastDate": "12/30",
+      "change1dPct": -0.25,
+      "change1wPct": -0.55,
+      "dollarVolume": 590711784.0,
+      "volRatio": 0.49,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 87.72
-        },
         {
           "d": "12/17",
           "c": 88.02
@@ -938,6 +934,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 88.1
+        },
+        {
+          "d": "12/31",
+          "c": 87.88
         }
       ]
     },
@@ -945,16 +945,12 @@ window.RADAR_DATA = {
       "symbol": "XLU",
       "name": "公用事业",
       "price": 42.62,
-      "change1dPct": -2.23,
-      "change1wPct": -1.09,
-      "dollarVolume": 521856328.0,
-      "volRatio": 0.61,
-      "lastDate": "12/30",
+      "change1dPct": -0.88,
+      "change1wPct": -1.68,
+      "dollarVolume": 556510650.0,
+      "volRatio": 0.66,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 41.96
-        },
         {
           "d": "12/17",
           "c": 42.72
@@ -990,6 +986,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 43.0
+        },
+        {
+          "d": "12/31",
+          "c": 42.62
         }
       ]
     },
@@ -997,16 +997,12 @@ window.RADAR_DATA = {
       "symbol": "XLRE",
       "name": "房地产",
       "price": 43.7,
-      "change1dPct": -2.61,
-      "change1wPct": -1.22,
-      "dollarVolume": 248377690.0,
-      "volRatio": 0.86,
-      "lastDate": "12/30",
+      "change1dPct": -1.33,
+      "change1wPct": -2.11,
+      "dollarVolume": 233694490.0,
+      "volRatio": 0.84,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 43.76
-        },
         {
           "d": "12/17",
           "c": 44.21
@@ -1042,6 +1038,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 44.29
+        },
+        {
+          "d": "12/31",
+          "c": 43.7
         }
       ]
     }
@@ -1053,16 +1053,12 @@ window.RADAR_DATA = {
       "support": 365.0,
       "note": "公开趋势观察位 $365",
       "price": 493.24,
-      "change1dPct": -0.14,
-      "change1wPct": -0.88,
-      "dollarVolume": 1281289548.0,
-      "volRatio": 0.49,
-      "lastDate": "12/30",
+      "change1dPct": -0.38,
+      "change1wPct": -0.65,
+      "dollarVolume": 1427683180.0,
+      "volRatio": 0.56,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 448.21
-        },
         {
           "d": "12/17",
           "c": 450.08
@@ -1098,6 +1094,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 495.14
+        },
+        {
+          "d": "12/31",
+          "c": 493.24
         }
       ]
     },
@@ -1107,16 +1107,12 @@ window.RADAR_DATA = {
       "support": 84.6,
       "note": "关注搜索流量与广告增速",
       "price": 104.87,
-      "change1dPct": -2.6,
-      "change1wPct": -8.19,
-      "dollarVolume": 459550827.0,
-      "volRatio": 1.02,
-      "lastDate": "12/30",
+      "change1dPct": -2.53,
+      "change1wPct": -9.17,
+      "dollarVolume": 754466241.0,
+      "volRatio": 1.65,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 97.84
-        },
         {
           "d": "12/17",
           "c": 100.53
@@ -1152,6 +1148,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 107.59
+        },
+        {
+          "d": "12/31",
+          "c": 104.87
         }
       ]
     },
@@ -1161,16 +1161,12 @@ window.RADAR_DATA = {
       "support": 93.0,
       "note": "公开趋势观察位 $93",
       "price": 87.68,
-      "change1dPct": -2.07,
-      "change1wPct": -6.03,
-      "dollarVolume": 438785792.0,
-      "volRatio": 0.6,
-      "lastDate": "12/30",
+      "change1dPct": -0.62,
+      "change1wPct": -9.6,
+      "dollarVolume": 416059136.0,
+      "volRatio": 0.62,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 92.63
-        },
         {
           "d": "12/17",
           "c": 107.14
@@ -1206,6 +1202,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 88.23
+        },
+        {
+          "d": "12/31",
+          "c": 87.68
         }
       ]
     },
@@ -1215,16 +1215,12 @@ window.RADAR_DATA = {
       "support": 580.0,
       "note": "关注 HBM/NAND 合约价",
       "price": 680.03,
-      "change1dPct": -4.54,
-      "change1wPct": -12.13,
-      "dollarVolume": 17147228462.0,
-      "volRatio": 0.68,
-      "lastDate": "12/30",
+      "change1dPct": -2.61,
+      "change1wPct": -11.8,
+      "dollarVolume": 18132727938.0,
+      "volRatio": 0.73,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 801.79
-        },
         {
           "d": "12/17",
           "c": 859.81
@@ -1260,6 +1256,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 698.22
+        },
+        {
+          "d": "12/31",
+          "c": 680.03
         }
       ]
     },
@@ -1269,16 +1269,12 @@ window.RADAR_DATA = {
       "support": 167.1,
       "note": "AI集群互联板块联动",
       "price": 193.04,
-      "change1dPct": -2.38,
-      "change1wPct": -7.35,
-      "dollarVolume": 435903624.0,
-      "volRatio": 0.52,
-      "lastDate": "12/30",
+      "change1dPct": -1.02,
+      "change1wPct": -8.93,
+      "dollarVolume": 519895328.0,
+      "volRatio": 0.64,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 207.41
-        },
         {
           "d": "12/17",
           "c": 237.81
@@ -1314,6 +1310,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 195.03
+        },
+        {
+          "d": "12/31",
+          "c": 193.04
         }
       ]
     },
@@ -1323,16 +1323,12 @@ window.RADAR_DATA = {
       "support": 117.8,
       "note": "关注数据中心业务指引",
       "price": 155.54,
-      "change1dPct": -2.56,
-      "change1wPct": -3.71,
-      "dollarVolume": 2154960038.0,
-      "volRatio": 0.57,
-      "lastDate": "12/30",
+      "change1dPct": -1.53,
+      "change1wPct": -5.49,
+      "dollarVolume": 1896748084.0,
+      "volRatio": 0.55,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 159.15
-        },
         {
           "d": "12/17",
           "c": 176.69
@@ -1368,6 +1364,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 157.96
+        },
+        {
+          "d": "12/31",
+          "c": 155.54
         }
       ]
     },
@@ -1377,16 +1377,12 @@ window.RADAR_DATA = {
       "support": 278.0,
       "note": "AI算力网络龙头风向标",
       "price": 386.85,
-      "change1dPct": -2.8,
-      "change1wPct": -0.54,
-      "dollarVolume": 6350839080.0,
-      "volRatio": 0.5,
-      "lastDate": "12/30",
+      "change1dPct": -1.74,
+      "change1wPct": -3.2,
+      "dollarVolume": 5475590955.0,
+      "volRatio": 0.44,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 360.68
-        },
         {
           "d": "12/17",
           "c": 389.05
@@ -1422,6 +1418,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 393.69
+        },
+        {
+          "d": "12/31",
+          "c": 386.85
         }
       ]
     },
@@ -1431,16 +1431,12 @@ window.RADAR_DATA = {
       "support": 321.1,
       "note": "关注产能利用率与关税动向",
       "price": 339.09,
-      "change1dPct": -1.02,
-      "change1wPct": -2.3,
-      "dollarVolume": 2454706419.0,
-      "volRatio": 0.59,
-      "lastDate": "12/30",
+      "change1dPct": -0.67,
+      "change1wPct": -3.08,
+      "dollarVolume": 2510113725.0,
+      "volRatio": 0.62,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 333.4
-        },
         {
           "d": "12/17",
           "c": 357.07
@@ -1476,6 +1472,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 341.38
+        },
+        {
+          "d": "12/31",
+          "c": 339.09
         }
       ]
     },
@@ -1485,16 +1485,12 @@ window.RADAR_DATA = {
       "support": null,
       "note": "美股活跃度晴雨表",
       "price": 77.57,
-      "change1dPct": -5.01,
-      "change1wPct": -5.4,
-      "dollarVolume": 221997583.0,
-      "volRatio": 0.66,
-      "lastDate": "12/30",
+      "change1dPct": -3.27,
+      "change1wPct": -5.55,
+      "dollarVolume": 268717994.0,
+      "volRatio": 0.83,
+      "lastDate": "12/31",
       "sparkline": [
-        {
-          "d": "12/16",
-          "c": 76.15
-        },
         {
           "d": "12/17",
           "c": 80.27
@@ -1530,6 +1526,10 @@ window.RADAR_DATA = {
         {
           "d": "12/30",
           "c": 80.19
+        },
+        {
+          "d": "12/31",
+          "c": 77.57
         }
       ]
     }
